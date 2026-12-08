@@ -2,7 +2,7 @@
 
 I'm Karon Bryan. I'm working toward a security analyst role. This repo is my hands-on lab work, and each lab is documented with what I did, what broke, and what I learned. Everything here was done by me in my own lab. I'm new to security and still learning, so I write down the mistakes too.
 
-There are three tracks here. The blue team track is about watching the network, reading logs, and catching attacks. The IAM track is about who gets access to what, and proving it. The IT support track is the day-to-day help desk work: tickets, Group Policy, remote support, and troubleshooting. All three build on the same isolated lab.
+There are three tracks here. The blue team track is about watching the network, reading logs, and catching attacks. The IAM track is about who gets access to what, and proving it. The IT support track is the day-to-day help desk work: tickets, Group Policy, remote support, and troubleshooting. All three mostly build on the same isolated lab.
 
 ## Certifications and Training
 
@@ -13,8 +13,8 @@ There are three tracks here. The blue team track is about watching the network, 
 | ServiceNow Administration Fundamentals | ServiceNow | Training completed |
 | ServiceNow ITSM Fundamentals | ServiceNow | Training completed |
 | Introduction to Cybersecurity | Cisco Networking Academy | Course completed (badge) |
-| Computer Hardware Basics | Cisco Networking Academy | Badge, August 2026 |
-| Operating Systems Basics | Cisco Networking Academy | Badge, August 2026 |
+| Computer Hardware Basics | Cisco Networking Academy | completed, August 2026 |
+| Operating Systems Basics | Cisco Networking Academy | completed, August 2026 |
 | CompTIA Security+ | CompTIA | In progress |
 
 ## Blue Team / SOC Labs
@@ -92,7 +92,7 @@ There are three tracks here. The blue team track is about watching the network, 
 
 ## Background
 
-I come from tech support (Tier 2) and healthcare IT. That work was mostly triage, tickets, and escalation, and staying calm when things are broken. It also meant verifying who I was talking to before touching an account, handling lockouts and resets, and working inside Epic with SSO. That maps pretty directly to help desk, security operations, and identity work. I'm CompTIA A+ certified and working on Security+ next (see Certifications and Training above).
+I come from Tier 2 tech support and healthcare IT, where the job went way beyond basic triage. It meant diagnosing root causes, fixing broken systems, and staying calm under pressure. Day to day, I verified user identities before touching accounts, handled lockouts and resets, and worked inside Epic with SSO. These experiences maps directly to help desk, security operations, and identity work. I'm CompTIA A+ certified and working on Security+ next (see Certifications and Training above).
 
 ## Contact
 
