@@ -4,6 +4,19 @@ I'm Karon Bryan. I'm working toward a security analyst role. This repo is my han
 
 There are three tracks here. The blue team track is about watching the network, reading logs, and catching attacks. The IAM track is about who gets access to what, and proving it. The IT support track is the day-to-day help desk work: tickets, Group Policy, remote support, and troubleshooting. All three build on the same isolated lab.
 
+## Certifications and Training
+
+| Credential | Issuer | Status |
+|------------|--------|--------|
+| CompTIA A+ (Core 1 220-1201, Core 2 220-1202) | CompTIA | Certified, December 2026 |
+| Google IT Support Professional Certificate | Google / Coursera | Completed |
+| ServiceNow Administration Fundamentals | ServiceNow | Training completed |
+| ServiceNow ITSM Fundamentals | ServiceNow | Training completed |
+| Introduction to Cybersecurity | Cisco Networking Academy | Course completed (badge) |
+| Computer Hardware Basics | Cisco Networking Academy | Badge, August 2026 |
+| Operating Systems Basics | Cisco Networking Academy | Badge, August 2026 |
+| CompTIA Security+ | CompTIA | In progress |
+
 ## Blue Team / SOC Labs
 
 | # | Lab | What it covers | Status |
@@ -54,18 +67,24 @@ There are three tracks here. The blue team track is about watching the network, 
 
 ## Tools and Skills So Far
 
-- VirtualBox
-- Kali Linux
-- Linux networking commands
+**Systems and Networking**
+
+- VirtualBox and snapshots
+- Kali Linux and Linux networking commands
 - Static IP configuration
 - Network segmentation
-- Snapshots
+
+**Active Directory and Identity**
+
 - Active Directory Domain Services and DNS
 - OU design and security groups
 - PowerShell (ActiveDirectory module)
 - Domain join and workstation management
 - Account lockout policy and troubleshooting (Event ID 4740)
 - Password resets, account enable/disable, and offboarding
+
+**IT Support and Ticketing**
+
 - ServiceNow incident management (priority, SLAs, escalation, on hold)
 - ServiceNow knowledge articles and approval workflow
 - Groups and roles in ServiceNow (itil)
@@ -73,7 +92,7 @@ There are three tracks here. The blue team track is about watching the network, 
 
 ## Background
 
-I come from tech support (Tier 2) and healthcare IT. That work was mostly triage, tickets, and escalation, and staying calm when things are broken. It also meant verifying who I was talking to before touching an account, handling lockouts and resets, and working inside Epic with SSO. That maps pretty directly to help desk, security operations, and identity work. I'm CompTIA A+ certified and studying for Security+.
+I come from tech support (Tier 2) and healthcare IT. That work was mostly triage, tickets, and escalation, and staying calm when things are broken. It also meant verifying who I was talking to before touching an account, handling lockouts and resets, and working inside Epic with SSO. That maps pretty directly to help desk, security operations, and identity work. I'm CompTIA A+ certified and working on Security+ next (see Certifications and Training above).
 
 ## Contact
 
