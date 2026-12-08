@@ -2,7 +2,7 @@
 
 I'm Karon Bryan. I'm working toward a security analyst role. This repo is my hands-on lab work, and each lab is documented with what I did, what broke, and what I learned. Everything here was done by me in my own lab. I'm new to security and still learning, so I write down the mistakes too.
 
-There are two tracks here. The blue team track is about watching the network, reading logs, and catching attacks. The IAM track is about who gets access to what, and proving it. Both build on the same isolated lab.
+There are three tracks here. The blue team track is about watching the network, reading logs, and catching attacks. The IAM track is about who gets access to what, and proving it. The IT support track is the day-to-day help desk work: tickets, Group Policy, remote support, and troubleshooting. All three build on the same isolated lab.
 
 ## Blue Team / SOC Labs
 
@@ -31,6 +31,17 @@ There are two tracks here. The blue team track is about watching the network, re
 | 7 | Single Sign-On with Entra ID and Okta | Connecting a SaaS app to Entra ID, plus SSO and MFA in an Okta developer account | Planned |
 | 8 | Access Request and Approval Workflow | Request form, approval, fulfillment, audit trail | Planned |
 | 9 | Automated Access Review (Capstone) | PowerShell script that exports memberships, flags stale and disabled accounts, and builds the review report | Planned |
+
+## IT Support / Help Desk Labs
+
+| # | Lab | What it covers | Status |
+|---|-----|----------------|--------|
+| 1 | Ticketing with ServiceNow | Incidents in a ServiceNow developer instance: category, priority, assign, resolve, close, and a knowledge article | Planned |
+| 2 | Group Policy and Mapped Drives | A GPO that maps a department drive, then a "my drive is missing" ticket fixed with gpupdate and gpresult | Planned |
+| 3 | Remote Support | Enabling Remote Desktop through Group Policy, then fixing a user's issue over RDP and Remote Assistance | Planned |
+| 4 | Windows Troubleshooting Toolkit | A slow PC ticket worked with Task Manager, Event Viewer, Services, SFC, and DISM | Planned |
+| 5 | Network Troubleshooting | DHCP on the domain controller, a broken client connection, and the ipconfig, nslookup, and ping fixes | Planned |
+| 6 | BitLocker Recovery | Encrypting the workstation, storing the recovery key in AD, and a locked out by BitLocker ticket | Planned |
 
 ## Lab Environment
 
