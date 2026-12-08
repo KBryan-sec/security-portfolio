@@ -92,7 +92,7 @@ There are three tracks here. The blue team track is about watching the network, 
 
 ## Background
 
-I come from Tier 2 tech support and healthcare IT, where the job went way beyond basic triage. It meant diagnosing root causes, fixing broken systems, and staying calm under pressure. Day to day, I verified user identities before touching accounts, handled lockouts and resets, and worked inside Epic with SSO. These experiences maps directly to help desk, security operations, and identity work. I'm CompTIA A+ certified and working on Security+ next (see Certifications and Training above).
+I come from Tier 2 tech support and healthcare IT, where the job went way beyond basic triage. It meant diagnosing root causes, fixing broken systems, and staying calm under pressure. Day to day, I verified user identities before touching accounts, handled lockouts and resets, and worked inside Epic with SSO. These experiences map directly to help desk, security operations, and identity work. I'm CompTIA A+ certified and working on Security+ next (see Certifications and Training above).
 
 ## Contact
 
