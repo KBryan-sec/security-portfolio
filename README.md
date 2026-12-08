@@ -36,7 +36,7 @@ There are three tracks here. The blue team track is about watching the network, 
 
 | # | Lab | What it covers | Status |
 |---|-----|----------------|--------|
-| 1 | Ticketing with ServiceNow | Incidents in a ServiceNow developer instance: category, priority, assign, resolve, close, and a knowledge article | Planned |
+| 1 | [Ticketing with ServiceNow](it-01-servicenow-ticketing/) | Incidents in a ServiceNow developer instance: category, priority, assign, resolve, close, and a knowledge article | Complete |
 | 2 | Group Policy and Mapped Drives | A GPO that maps a department drive, then a "my drive is missing" ticket fixed with gpupdate and gpresult | Planned |
 | 3 | Remote Support | Enabling Remote Desktop through Group Policy, then fixing a user's issue over RDP and Remote Assistance | Planned |
 | 4 | Windows Troubleshooting Toolkit | A slow PC ticket worked with Task Manager, Event Viewer, Services, SFC, and DISM | Planned |
@@ -50,6 +50,7 @@ There are three tracks here. The blue team track is about watching the network, 
 - Metasploitable 2 as the intentionally vulnerable target
 - A VirtualBox internal network with no route to the internet or my home network
 - Windows Server 2022 domain controller (DC01) and a Windows 11 workstation (CLIENT01) on a separate internal network for the IAM track
+- A free ServiceNow Personal Developer Instance for ticketing
 
 ## Tools and Skills So Far
 
@@ -65,6 +66,9 @@ There are three tracks here. The blue team track is about watching the network, 
 - Domain join and workstation management
 - Account lockout policy and troubleshooting (Event ID 4740)
 - Password resets, account enable/disable, and offboarding
+- ServiceNow incident management (priority, SLAs, escalation, on hold)
+- ServiceNow knowledge articles and approval workflow
+- Groups and roles in ServiceNow (itil)
 - Technical documentation
 
 ## Background
